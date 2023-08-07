@@ -1,3 +1,4 @@
+```
 #!/bin/bash
 DATABASE=$1
 USERNAME=$2
@@ -16,3 +17,4 @@ fi
 
 # Done
 echo "Done !"
+```
