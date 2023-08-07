@@ -1,3 +1,4 @@
+```
 #!/bin/bash
 
 USERNAME="$1"
@@ -41,3 +42,4 @@ echo "MySQL user password is $RANDOM_PASS"
 
 # Done
 echo "Done !"
+```
